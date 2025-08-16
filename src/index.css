@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --admin-primary: #4f46e5; /* indigo-600 */
+  --admin-success: #10b981; /* emerald-500 */
+  --admin-accent: #8b5cf6; /* violet-500 */
+  --admin-tertiary: rgba(99, 102, 241, 0.06);
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+.hover-lift:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+}
